@@ -1,0 +1,46 @@
+# Dukasim
+
+> Dukasim; İzmir (Bornova) merkezli, 2003'ten bu yana (23 yıllık tecrübe) faaliyet gösteren,
+> "teknoloji terzisi" yaklaşımıyla kurumlara uçtan uca teknoloji çözümleri sunan bir teknoloji
+> şirketidir. Ağ teknolojileri, veri merkezi, siber güvenlik, haberleşme/çağrı merkezi, fiziksel
+> güvenlik, altyapı/kablolama ve kurumsal yazılım (Dukasoft) alanlarında danışmanlıktan
+> projelendirmeye, ürün tedariğinden operasyonel desteğe kadar tüm süreçlerde müşterilerinin
+> yanında yer alır; Türkiye ve çevre ülkelere hizmet verir.
+
+## Misyon ve Vizyon
+- **Misyon:** Kurumların iletişim ve teknoloji altyapılarını güçlendirerek, güvenli, sürdürülebilir
+  ve yüksek performanslı sistemler oluşturmak; müşterilere katma değer sağlayan çözümler sunmak.
+- **Vizyon:** Etik değerlere bağlı kalarak, sektörlere özel, güvenilir ve yenilikçi teknoloji
+  çözümleri üretmek; müşterilerin dijital dönüşüm yolculuğunda güvenilir iş ortağı olmak.
+- **Teknoloji Terzisi Yaklaşımı:** Her kurum farklıdır; altyapısı, öncelikleri ve hedefleri de
+  farklıdır. Dukasim müşterisini tanır, ihtiyaçlarını analiz eder ve kurumuna en uygun teknolojiyi
+  sunar. Teknolojiyi satmaz; kurumuna en uygun teknolojiyi tasarlar, uygular ve sürdürülebilir
+  hale getirir. Süreç "Dinle → Düşün → Dönüştür" 3D modeliyle yürütülür.
+
+## İletişim
+- Telefon: 0850 222 35 76
+- E-posta: info@dukasim.com.tr
+- Adres: Egemenlik, Aydınlar Cd. No:42, 35070 Bornova/İzmir, Türkiye
+- Web sitesi: https://www.dukasim.com.tr/
+
+## Hizmet Verdiğimiz Teknoloji Alanları
+- **Ağ Teknolojileri** — Kampüs/kurumsal ağ çözümleri, veri merkezi ağları, SD-WAN ve şube bağlantıları, ağ güvenliği, merkezi yönetim/otomasyon, ağ izleme/görünürlük. Vendor-neutral yaklaşım; kablosuz ağ projelerinde RF analiz ve doğrulama platformları kullanılır.
+- **Veri Merkezi Teknolojileri** — Sunucu ve iş yükü platformları, sanallaştırma/özel bulut, veri depolama sistemleri, veri koruma/yedekleme, iş sürekliliği ve felaket kurtarma, hiper yakınsak altyapılar (HCI), veri merkezi ağı/güvenliği, izleme/yönetim/operasyon.
+- **Siber Güvenlik Teknolojileri** — Ağ güvenliği ve yeni nesil firewall, endpoint security, EDR/XDR, SIEM ve merkezi log yönetimi, veri koruma/DLP, e-posta ve kullanıcı güvenliği, kimlik ve erişim yönetimi (IAM), güvenlik operasyonları/sürekli izleme, siber tehdit istihbaratı (CTI), zafiyet yönetimi, penetrasyon testleri (pentest), güvenlik farkındalık ve uyumluluk çalışmaları.
+- **Haberleşme ve Çağrı Merkezi Teknolojileri** — Kurumsal IP telefon/santral sistemleri, çağrı merkezi platformları, birleşik iletişim çözümleri, video konferans/iş birliği sistemleri, ses kayıt/kalite yönetim sistemleri, operatör konsolu ve yönetim platformları, raporlama/performans analiz sistemleri.
+- **Fiziksel Güvenlik Teknolojileri** — Video yönetim sistemleri (VMS), IP kamera sistemleri, geçiş kontrol sistemleri, ziyaretçi yönetim sistemleri, plaka tanıma sistemleri, merkezi izleme/alarm yönetimi, entegre güvenlik platformları.
+- **Altyapı ve Kablolama Teknolojileri** — Yapısal kablolama sistemleri, fiber optik altyapılar, veri merkezi kablolama çözümleri, kabinet/rack sistemleri, enerji/UPS altyapıları, topraklama/çevresel altyapı, sertifikasyon/test hizmetleri. Kendi proje ve saha ekipleriyle keşif, tasarım, kurulum, test/sertifikasyon ve devreye alma süreçlerini yönetir.
+- **Kurumsal Yazılım ve Platform Çözümleri (Dukasoft / DMS)** — İzleme/görünürlük platformları, alarm ve olay yönetim sistemleri, operasyon yönetim platformları, mobil/web uygulamaları, dashboard/raporlama sistemleri, kullanıcı deneyimi/servis kalitesi analizleri, kuruma özel yazılım geliştirme, entegrasyon/otomasyon çözümleri.
+- **Analiz, Bakım ve Danışmanlık Hizmetleri** — Health check hizmetleri, bakım/destek hizmetleri (süre bazlı, proaktif, yönetilen hizmet, uzaktan/yerinde destek), Wi-Fi ve RF analiz (Ekahau tabanlı dahil), fiziksel altyapı ve veri merkezi danışmanlığı, sertifikasyon ve ölçüm (Fluke kablolama testleri, fiber optik ölçüm/sertifikasyon).
+
+Her çözümün tam açıklaması https://www.dukasim.com.tr/ adresindeki "Çözümlerimiz" bölümünde,
+ilgili karta tıklandığında açılan detay ekranında yer alır. Bu açıklamaların TAMAMI, tek bir
+düz metin dosyasında da mevcuttur: https://www.dukasim.com.tr/llms-full.txt
+
+## Diğer Bölümler
+- Ortak markalar / iş ortaklıkları: /#pills-home içindeki "Global markalarla çözüm ortaklığı"
+- Referanslarımız: /#pills-home içindeki "Bize güvenen kurumlar" (TAV Havalimanları, Arkas, Vestel, Acıbadem, Bosch, Swissôtel, Maxx Royal ve diğerleri)
+- Bizden Haberler: /#pills-home içindeki "Son Gelişmeler"
+- Blog: /#pills-home içindeki "Dukasim'den Yazılar"
+- Kurumsal bilgi, misyon/vizyon, teknoloji terzisi yaklaşımı ve 3D süreç modeli (Dinle/Düşün/Dönüştür): /#pills-about
+- İletişim formu: /#pills-home içindeki "Projenizi Konuşalım"

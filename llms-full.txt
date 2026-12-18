@@ -1,0 +1,220 @@
+# Dukasim — Tam İçerik (llms-full.txt)
+
+> Bu dosya, kısa özet olan llms.txt dosyasının aksine, sitedeki tüm önemli
+> metinsel içeriği TEK PARÇA ve TAM olarak içerir. Bazı yapay zeka/arama
+> botları uzun sayfaları takip edemediği veya JavaScript ile render edilen
+> içeriği okuyamadığı için, bu dosya doğrudan ham metin olarak eksiksiz
+> içeriğe erişim sağlar.
+
+## Şirket Hakkında
+
+Dukasim; İzmir (Bornova) merkezli, 2003 yılından bu yana (23 yıllık tecrübe)
+faaliyet gösteren bir teknoloji şirketidir. 23 yıllık sektör tecrübesiyle;
+haberleşme, ağ teknolojileri, siber güvenlik, veri merkezi ve yazılım
+alanlarında kurumlara uçtan uca teknoloji çözümleri sunar. Danışmanlıktan
+projelendirmeye, ürün tedariğinden operasyonel desteğe kadar tüm süreçlerde
+müşterilerinin yanında yer alır; bugünün ihtiyaçlarını karşılarken yarının
+teknoloji yatırımlarını da birlikte planlar.
+
+## Misyon, Vizyon ve Yaklaşım
+
+**Misyonumuz:** Kurumların iletişim ve teknoloji altyapılarını güçlendirerek,
+güvenli, sürdürülebilir ve yüksek performanslı sistemler oluşturmak;
+müşterilerimize katma değer sağlayan çözümler sunmak.
+
+**Vizyonumuz:** Etik değerlere bağlı kalarak, sektörlere özel, güvenilir ve
+yenilikçi teknoloji çözümleri üretmek; müşterilerimizin dijital dönüşüm
+yolculuğunda güvenilir iş ortağı olmak.
+
+**Teknoloji Terzisi Yaklaşımımız:** Her kurum farklıdır; altyapısı,
+öncelikleri ve hedefleri de farklıdır. Dukasim, müşterisini tanır,
+ihtiyaçlarını analiz eder ve kurumuna en uygun teknolojiyi sunar.
+Teknolojiyi satmıyoruz; kurumunuza en uygun teknolojiyi tasarlıyor,
+uyguluyor ve sürdürülebilir hale getiriyoruz.
+
+**Projeye Bakış Açımız — 3D Süreç Modeli (Dinle, Düşün, Dönüştür):**
+Teknoloji yatırımlarının amacı yalnızca yeni sistemler kurmak veya mevcut
+altyapıları yenilemek değildir. Gerçek değer, teknolojinin kuruma sağladığı
+sürdürülebilir fayda ile ölçülür: iş sürekliliğinin sağlanması, operasyonel
+risklerin azaltılması, verimlilik ve performansın artırılması, kullanıcı
+deneyiminin iyileştirilmesi, kurumsal büyüme ve dönüşümün desteklenmesi.
+
+- *Dinle:* Kurumu, kullanıcıları ve ihtiyaçları dinleriz. Mevcut altyapıyı
+  analiz eder, riskleri ve darboğazları belirleriz. Kurumsal hedefleri
+  değerlendirir, kullanıcı beklentilerini dinler, operasyonel gereksinimleri
+  ortaya çıkarırız.
+- *Düşün:* İhtiyaçlara en uygun teknolojiyi tasarlarız. Alternatif senaryolar
+  oluşturur, teknoloji ve platform seçimlerini yaparız. Güvenlik ve
+  performans gereksinimlerini değerlendirir, entegrasyonları planlar, bütçe
+  ve yatırım planlarını oluştururuz.
+- *Dönüştür:* Tasarlanan çözümü hayata geçiririz. Kurulum ve devreye alma
+  süreçlerini yönetir, test ve doğrulama çalışmaları gerçekleştiririz.
+  Operasyonları görünür hale getirir, izleme/raporlama süreçleri kurar,
+  sürekli destek ve iyileştirme sağlarız.
+
+## Hizmet Verdiğimiz Teknoloji Alanları (Tam Açıklamalar)
+
+Aşağıda Dukasim'in sunduğu 7 ana teknoloji alanı ve analiz/bakım/danışmanlık
+hizmetlerinin tam açıklaması yer alır. Web sitesinde "Çözümlerimiz"
+bölümündeki kartlara tıklandığında bu içerik tam ekran olarak gösterilir.
+
+### 1. Ağ Teknolojileri
+
+**Kısa özet:** Kampüs ağlarından SD-WAN'a, ağ güvenliğinden merkezi yönetime kadar üretici bağımsız yaklaşımla tasarlanan ağ altyapıları kuruyoruz.
+
+Bulut servisleri, güvenlik sistemleri, kurumsal uygulamalar, haberleşme platformları ve kullanıcı deneyimi doğrudan ağ performansına bağlıdır. Bu nedenle ağ teknolojilerini yalnızca cihazları birbirine bağlayan bir yapı olarak değil, kurumların operasyonel sürekliliğini ve dijital dönüşümünü destekleyen kritik bir platform olarak ele alıyoruz.
+
+Kampüs ve kurumsal ağ çözümlerinden veri merkezi ağlarına, SD-WAN ve şube bağlantılarından ağ güvenliği çözümlerine, merkezi yönetim ve otomasyondan ağ izleme ve görünürlüğe kadar geniş bir çözüm yelpazesiyle çalışıyoruz.
+
+Özellikle kablosuz ağ projelerinde, uluslararası kabul görmüş RF analiz ve doğrulama platformları kullanarak tasarım, doğrulama ve optimizasyon çalışmaları gerçekleştiriyoruz.
+
+Ağ teknolojilerinde üretici bağımsız (vendor-neutral) bir yaklaşım benimsiyoruz; alanında lider üreticilerle çalışıyor ve global teknoloji üreticilerinin çözümlerini kurumların ihtiyaçlarına göre değerlendiriyoruz.
+
+Doğru tasarlanmış bir ağ altyapısı; uzun ömürlü yatırım, operasyonel süreklilik, yeni teknolojilere uyum, kolay yönetilebilirlik ve düşük toplam sahip olma maliyeti sağlar.
+
+
+### 2. Veri Merkezi Teknolojileri
+
+**Kısa özet:** Sunucu ve iş yükü platformlarından hiper yakınsak (HCI) altyapılara, felaket kurtarmadan veri korumaya kadar uçtan uca veri merkezi mimarileri tasarlıyoruz.
+
+Veri merkezi teknolojilerini, kurumların operasyonel sürekliliğini ve dijital dönüşümünü destekleyen kritik bir platform olarak tasarlıyoruz.
+
+Sunucu ve iş yükü platformları, sanallaştırma ve özel bulut, veri depolama sistemleri, veri koruma ve yedekleme, iş sürekliliği ve felaket kurtarma, hiper yakınsak altyapılar (HCI), veri merkezi ağı ve güvenliği ile izleme/yönetim/operasyon olmak üzere sekiz ayrı çözüm alanında hizmet veriyoruz.
+
+Doğru tasarlanmış bir veri merkezi altyapısı; iş sürekliliğini sağlar, veri güvenliğini artırır, kesintileri minimize eder, operasyonel verimlilik sunar, ölçeklenebilir büyüme imkânı tanır ve felaket senaryolarına karşı korur.
+
+Veri merkezi projelerinde de üretici bağımsız (vendor-neutral) yaklaşımımızla hareket ediyor; kurumların ihtiyaçlarını analiz ederek en uygun mimariyi tasarlıyoruz.
+
+Sonuç olarak; verinizin güvenliğini, erişilebilirliğini ve ölçeklenebilirliğini aynı anda gözeten, kurumunuzun büyüklüğüne uygun bir veri merkezi çözümü sunuyoruz.
+
+
+### 3. Siber Güvenlik Teknolojileri
+
+**Kısa özet:** Yeni nesil güvenlik duvarından EDR/XDR'a, SIEM'den pentest ve güvenlik farkındalığına kadar üretici bağımsız bir siber güvenlik mimarisi kuruyoruz.
+
+Siber güvenliği yalnızca bir teknoloji yatırımı değil, kurumsal dayanıklılığı ve iş sürekliliğini sağlayan kritik bir yapı taşı olarak görüyoruz. Üretici bağımsız yaklaşımımızla kurumların risk profillerini analiz ederek en uygun güvenlik mimarisini tasarlıyor ve hayata geçiriyoruz.
+
+Doğru yapılandırılmamış bir güvenlik altyapısı; hizmet kesintilerine, kritik veri kayıplarına, finansal zararlara, yasal/düzenleyici yaptırımlara, kurumsal itibar kaybına ve müşteri güveninin zedelenmesine yol açabilir. Siber güvenlik yatırımlarının temel amacı; riskleri azaltmak, iş sürekliliğini korumak, kurumsal verileri güvence altına almak, tehditlere karşı görünürlük sağlamak, olaylara hızlı müdahale edebilmek, kurumsal dayanıklılığı artırmak ve mevzuat/uyumluluk gereksinimlerini karşılamaktır.
+
+Çözüm alanlarımız: ağ güvenliği ve yeni nesil firewall sistemleri, endpoint security platformları, EDR/XDR çözümleri, SIEM ve merkezi log yönetimi, veri koruma ve DLP çözümleri, e-posta ve kullanıcı güvenliği, kimlik ve erişim yönetimi (IAM), güvenlik operasyonları ve sürekli izleme, siber tehdit istihbaratı (CTI), zafiyet yönetimi ve güvenlik değerlendirmeleri, penetrasyon testleri (pentest), güvenlik farkındalık ve uyumluluk çalışmaları.
+
+Amacımız saldırıları yalnızca engellemek değil; kurumların güvenli, sürdürülebilir ve dayanıklı bir yapıya kavuşmasını sağlamaktır.
+
+
+### 4. Haberleşme ve Çağrı Merkezi Teknolojileri
+
+**Kısa özet:** Kurumsal IP telefon ve santral sistemlerinden çağrı merkezi platformlarına, birleşik iletişimden raporlama ve performans analizine uzanan çözümler sunuyoruz.
+
+İletişim, kurumların müşterileri, iş ortakları ve çalışanları ile kurduğu en kritik bağlardan biridir. Müşterilerin kuruma ilk ulaşma deneyimi, çalışanların iş birliği süreçleri ve operasyonların kesintisiz yürütülmesi büyük ölçüde iletişim altyapılarının performansına bağlıdır.
+
+Özellikle çağrı merkezi yapıları; yalnızca çağrı karşılayan sistemler değil, müşteri deneyimini yöneten, hizmet kalitesini ölçen ve operasyonel verimliliği artıran stratejik platformlar haline gelmiştir.
+
+Çözüm alanlarımız: kurumsal IP telefon ve santral sistemleri, çağrı merkezi platformları, birleşik iletişim çözümleri, video konferans ve iş birliği sistemleri, ses kayıt ve kalite yönetim sistemleri, operatör konsolu ve yönetim platformları, raporlama ve performans analiz sistemleri.
+
+Her çağrı bir müşteri deneyimi, her iletişim bir kurum itibarıdır.
+
+
+### 5. Fiziksel Güvenlik Teknolojileri
+
+**Kısa özet:** IP kamera ve video yönetim sistemlerinden geçiş kontrolüne, plaka tanımadan entegre güvenlik platformlarına kadar bütünleşik fiziksel güvenlik çözümleri kuruyoruz.
+
+Kurumların çalışanlarını, tesislerini, kritik varlıklarını ve operasyonlarını koruyabilmesi için fiziksel güvenlik sistemleri önemli bir role sahiptir. Günümüzde fiziksel güvenlik yalnızca olayları kayıt altına alan sistemlerden ibaret değildir; modern güvenlik platformları olayların tespit edilmesi, analiz edilmesi, alarm üretilmesi ve hızlı müdahale süreçlerinin yönetilmesini sağlayan bütünleşik yapılara dönüşmüştür.
+
+Çözüm alanlarımız: video yönetim sistemleri (VMS), IP kamera sistemleri, geçiş kontrol sistemleri, ziyaretçi yönetim sistemleri, plaka tanıma sistemleri, merkezi izleme ve alarm yönetimi, entegre güvenlik platformları.
+
+Doğru kurgulanan bir fiziksel güvenlik altyapısı; çalışan ve ziyaretçi güvenliğini artırır, kritik varlıkların korunmasını sağlar, iş sürekliliğini destekler, güvenlik risklerini azaltır, olaylara hızlı müdahale imkânı sunar, merkezi izleme/yönetim kabiliyeti kazandırır.
+
+Güvenlik yalnızca bir olayı kaydetmek değil, olayı gerçekleşmeden önce fark edebilmek ve doğru aksiyonu alabilmektir.
+
+
+### 6. Altyapı ve Kablolama Teknolojileri
+
+**Kısa özet:** Yapısal kablolamadan fiber optik altyapıya, enerji/UPS'ten sertifikasyon ve test hizmetlerine kadar kendi proje ve saha ekiplerimizle uçtan uca hizmet veriyoruz.
+
+Tüm teknoloji yatırımlarının temelinde güçlü, standartlara uygun ve sürdürülebilir bir altyapı bulunur. Ağ sistemlerinden veri merkezlerine, güvenlik çözümlerinden haberleşme sistemlerine kadar tüm teknolojiler fiziksel altyapı üzerine inşa edilir. Sağlam bir temel olmadan güçlü bir teknoloji ekosistemi oluşturulamaz.
+
+Yanlış planlanmış veya standartlara uygun olmayan altyapılar; performans kayıplarına, kesintilere, güvenlik risklerine, yüksek bakım maliyetlerine ve büyüme/dönüşüm kısıtlamalarına yol açar. Doğru tasarlanmış altyapılar ise uzun ömürlü yatırım, operasyonel süreklilik, yeni teknolojilere uyum, yönetilebilirlik ve düşük toplam sahip olma maliyeti sağlar.
+
+Çözüm alanlarımız: yapısal kablolama sistemleri, fiber optik altyapılar, veri merkezi kablolama çözümleri, kabinet ve rack sistemleri, enerji ve UPS altyapıları, topraklama ve çevresel altyapılar, sertifikasyon ve test hizmetleri.
+
+Kendi proje ve saha ekipleriyle; keşif ve ihtiyaç analizlerini gerçekleştirir, altyapı projelerini tasarlar ve projelendirir, uygulama ve kurulum süreçlerini yönetir, test ve sertifikasyon çalışmalarını gerçekleştirir, dokümantasyon ve devreye alma süreçlerini tamamlarız.
+
+
+### 7. Kurumsal Yazılım ve Platform Çözümleri (Dukasoft / DMS)
+
+**Kısa özet:** DMS platformumuzla izleme, alarm yönetimi, raporlama ve entegrasyonu tek çatı altında toplayan kuruma özel yazılım çözümleri geliştiriyoruz.
+
+Günümüzde kurumlar çok sayıda teknoloji yatırımı yapmakta, ancak bu sistemlerden üretilen verilerin anlamlandırılması ve operasyonel süreçlerin yönetilmesi giderek daha kritik hale gelmektedir. Dukasoft çatısı altında geliştirdiğimiz DMS platformu, masaüstü, mobil ve web arayüzleriyle bu ihtiyaca cevap verir.
+
+Doğru tasarlanmış bir yazılım/platform altyapısı; operasyonel görünürlük sağlar, süreçleri ölçülebilir hale getirir, problem tespit ve müdahale sürelerini azaltır, veriye dayalı karar almayı destekler, verimliliği artırır, kullanıcı deneyimini iyileştirir.
+
+Çözüm alanlarımız: izleme ve görünürlük platformları, alarm ve olay yönetim sistemleri, operasyon yönetim platformları, mobil ve web uygulamaları, dashboard ve raporlama sistemleri, kullanıcı deneyimi ve servis kalitesi analizleri, kuruma özel yazılım geliştirme, entegrasyon ve otomasyon çözümleri.
+
+
+## Analiz, Bakım ve Danışmanlık Hizmetleri
+
+Teknoloji yatırımlarının başarısı yalnızca doğru ürün seçimiyle değil, sistemlerin düzenli olarak analiz edilmesi, izlenmesi ve sürekli iyileştirilmesiyle mümkündür. Dukasim olarak kurumların BT altyapılarını yalnızca kurmuyor, performansını ölçüyor, risklerini analiz ediyor ve sürdürülebilir operasyonlar için danışmanlık sağlıyoruz.
+
+- **Health Check Hizmetleri:** Teknoloji ve altyapı analizleri, sistem ve veri merkezi değerlendirmeleri, performans ve kapasite analizleri, risk ve iyileştirme raporları.
+- **Bakım ve Destek Hizmetleri:** Süre bazlı destek modelleri, proaktif bakım hizmetleri, yönetilen hizmet modelleri, uzaktan ve yerinde destek.
+- **Wi-Fi ve RF Analiz:** Kablosuz ağ sağlık kontrolleri, RF analizleri ve optimizasyon, kapsama ve kapasite analizleri, Ekahau tabanlı Wi-Fi analizleri.
+- **Fiziksel Altyapı ve DC Danışmanlığı:** Sistem odası uygunluk analizleri, enerji ve çevresel değerlendirme, veri merkezi altyapı kontrolleri, kablolama değerlendirmeleri.
+- **Sertifikasyon ve Ölçüm:** Fluke kablolama testleri, fiber optik ölçüm ve sertifikasyon, performans doğrulama çalışmaları, altyapı uygunluk raporlamaları.
+
+
+## İş Ortaklarımız
+
+Dukasim, çözüm alanlarına göre kategorize edilmiş geniş bir üretici/iş ortağı ekosistemiyle vendor-neutral şekilde çalışır:
+
+- **Geniş Alan Ağ Ürünleri:** HPE Aruba Networking, Peplink, Cisco
+- **Kablolu ve Kablosuz Lokal Ağ Ürünleri:** HPE Aruba, Huawei, Cisco, Extreme Networks, Ruckus Wireless
+- **Kablolama Ürünleri:** Lande, HCS Cabling Systems, Legrand
+- **Ağ Güvenlik Ürünleri:** Fortinet, Check Point, Palo Alto Networks, Coslat
+- **Hyperconverged Sistemler:** HPE, Dell, Nutanix
+- **Sanallaştırma Ürünleri:** VMware, HPE
+- **Storage/Depolama Ürünleri:** HPE, Pure Storage, Dell, Lenovo, Huawei
+- **Cold Backup Ürünleri:** Forseca
+- **Veri Güvenliği Ürünleri:** QNAP, Synology, Veeam, Zerto, Acronis
+- **Son Kullanıcı Ürünleri:** HPE, Lenovo, Dell
+- **Endpoint Security Ürünleri:** Trellix, Check Point, Trend Micro, Acronis
+- **CCTV Sistemleri Ürünleri:** Hikvision, Dahua, Hanwha, Panasonic, Bosch, Axis Communications, Milestone
+- **Video Konferans Ürünleri:** Logitech, Cisco, Jabra
+- **Çağrı Merkezi Ürünleri:** Tegsoft
+- **Telefon Santrali Ürünleri:** Tegsoft, 3CX, Unify, Avaya, LG Ericsson
+
+
+## Referanslarımız
+
+Aralarında TAV Havalimanları, Arkas, Vestel, Acıbadem, Bosch, Radisson Blu,
+Swissôtel Hotels & Resorts, Maxx Royal Resorts, Ramada by Wyndham, Park Inn,
+Corendon Airlines, Türk Tuborg, İzmirgaz, Dilek Holding, Elginkan, Bambi
+Yatak Sanatı, Abalıoğlu, Euro Gıda, Ege Endüstri, Eldor Corporation, Batıçim,
+Altekma Group, Amcor, Ege Fren, Vedaş, Baylan High Class, Xanadu High Class,
+Birsev Hukuk, İnci Sigorta, Ege Ev Ürünleri, Kansai Altan, İzmir Ticaret
+Odası, Türk Eczacıları Birliği, Erk Holding, Bayraktar, İzO, TACS Güvenlik
+Çözümleri, Polat Group Holding, Magdeburger Sigorta, Port Nature, Sixt Rent
+a Car ve Villasepeti.com'un bulunduğu geniş bir müşteri portföyüne hizmet
+veriyoruz.
+
+
+## Diğer Bölümler
+
+- **Ortak Markalar / İş Ortaklıkları:** Sitenin "Global markalarla çözüm
+  ortaklığı" bölümünde, Dukasim'in birlikte çalıştığı marka/iş ortaklarının
+  logoları listelenir. Bu liste admin paneli üzerinden güncellenir.
+- **Referanslarımız:** "Bize güvenen kurumlar" bölümünde referans müşteriler
+  listelenir.
+- **Bizden Haberler:** Şirket haberleri ve duyuruları "Son Gelişmeler"
+  bölümünde yayınlanır, admin paneli üzerinden güncellenir.
+- **Blog:** "Dukasim'den Yazılar" bölümünde teknoloji ve sektörle ilgili
+  makaleler yayınlanır; bazı yazılara video içerik de eklenmiş olabilir.
+  Admin paneli üzerinden güncellenir.
+- **İletişim Formu:** "Projenizi Konuşalım" bölümünden doğrudan mesaj
+  gönderilebilir.
+
+## Not
+
+Haberler, blog yazıları ve ortak marka listesi admin paneli üzerinden
+dinamik olarak güncellendiği için bu dosyadaki (varsa) örnekler güncelliğini
+yitirmiş olabilir; en güncel hâli için https://www.dukasim.com.tr/ adresini
+ziyaret edin.
