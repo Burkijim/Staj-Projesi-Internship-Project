@@ -1,0 +1,65 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGrad" cx="30%" cy="20%" r="90%">
+      <stop offset="0%" stop-color="#141a2c"/>
+      <stop offset="100%" stop-color="#05070d"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4fd8ff"/>
+      <stop offset="100%" stop-color="#8b7bff"/>
+    </linearGradient>
+    <radialGradient id="nodeGlowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4fd8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4fd8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nodeGlowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b7bff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+
+  <g stroke="url(#lineGrad)" stroke-width="1.4" opacity="0.55" fill="none">
+    <line x1="120" y1="120" x2="330" y2="90"/>
+    <line x1="330" y1="90" x2="560" y2="150"/>
+    <line x1="560" y1="150" x2="700" y2="90"/>
+    <line x1="330" y1="90" x2="300" y2="270"/>
+    <line x1="120" y1="120" x2="180" y2="300"/>
+    <line x1="180" y1="300" x2="300" y2="270"/>
+    <line x1="300" y1="270" x2="480" y2="320"/>
+    <line x1="480" y1="320" x2="560" y2="150"/>
+    <line x1="480" y1="320" x2="660" y2="380"/>
+    <line x1="560" y1="150" x2="660" y2="380"/>
+    <line x1="180" y1="300" x2="260" y2="440"/>
+    <line x1="260" y1="440" x2="480" y2="320"/>
+    <line x1="660" y1="380" x2="720" y2="230"/>
+    <line x1="700" y1="90" x2="720" y2="230"/>
+  </g>
+
+  <g>
+    <circle cx="120" cy="120" r="34" fill="url(#nodeGlowCyan)"/>
+    <circle cx="330" cy="90" r="26" fill="url(#nodeGlowViolet)"/>
+    <circle cx="560" cy="150" r="40" fill="url(#nodeGlowCyan)"/>
+    <circle cx="700" cy="90" r="24" fill="url(#nodeGlowViolet)"/>
+    <circle cx="300" cy="270" r="30" fill="url(#nodeGlowViolet)"/>
+    <circle cx="180" cy="300" r="22" fill="url(#nodeGlowCyan)"/>
+    <circle cx="480" cy="320" r="36" fill="url(#nodeGlowCyan)"/>
+    <circle cx="660" cy="380" r="28" fill="url(#nodeGlowViolet)"/>
+    <circle cx="260" cy="440" r="20" fill="url(#nodeGlowCyan)"/>
+    <circle cx="720" cy="230" r="22" fill="url(#nodeGlowViolet)"/>
+  </g>
+
+  <g fill="#eef1f8">
+    <circle cx="120" cy="120" r="5"/>
+    <circle cx="330" cy="90" r="4"/>
+    <circle cx="560" cy="150" r="6"/>
+    <circle cx="700" cy="90" r="4"/>
+    <circle cx="300" cy="270" r="5"/>
+    <circle cx="180" cy="300" r="4"/>
+    <circle cx="480" cy="320" r="5.5"/>
+    <circle cx="660" cy="380" r="4.5"/>
+    <circle cx="260" cy="440" r="3.5"/>
+    <circle cx="720" cy="230" r="4"/>
+  </g>
+</svg>
